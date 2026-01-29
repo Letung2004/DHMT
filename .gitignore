@@ -1,0 +1,41 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Compiled Object files
+*.o
+*.obj
+
+# DLL files
+*.dll
+
+# Visual Studio files
+*.vcxproj.user
+*.sdf
+*.opensdf
+*.suo
+*.ipch
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
